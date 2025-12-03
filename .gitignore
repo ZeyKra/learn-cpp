@@ -1,14 +1,55 @@
-# Directories
+# Visual Studio
 .vs/
-Binaries/
-
-# Files
-*.vcxproj
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+ipch/
+*.opensdf
+*.sdf
 *.vcxproj.user
-*.vcxproj.filters
-*.sln
-*.log
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+cmake-build-*/
+out/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
 Makefile
 
-# Exclude
-!Vendor/Binaries
+# Compiled object files and binaries
+*.o
+*.obj
+*.lo
+*.la
+
+# Libraries and executables
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+
+# g++ and coverage
+*.gch
+*.gcno
+*.gcda
+
+# IDEs and editor folders
+.vscode/
+*.code-workspace
+
+# Misc
+tags
+*.log
+*.stackdump
+*.out
